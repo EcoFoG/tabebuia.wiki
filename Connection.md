@@ -1,5 +1,3 @@
-# Connection
-
 ## Remote Desktop 
 
 The most common connection to Tabebuia is via the Remote Desktop Protocol (RDP) although other methods such as SSH tunneling can be used.
