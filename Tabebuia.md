@@ -1,5 +1,3 @@
-# Tabebuia 
-
 Wiki to help Tabebuia use, management, and administration.
 
 
