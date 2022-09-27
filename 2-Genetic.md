@@ -1,3 +1,3 @@
-Tips and code for classic genetic analysis, including:
+Tips and code for genetic analysis, including:
 
 1. Handling `fastq`
