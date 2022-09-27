@@ -1,10 +1,12 @@
+Everything about how to use the cluster.
+
 # Connection
 
 ## Remote Desktop 
 
 The most common connection to Tabebuia is via the Remote Desktop Protocol (RDP) although other methods such as SSH tunneling can be used.
 
-#### Windows
+### Windows
 
 In windows use the "Remote Desktop Connection" tool with the address tabebuia.ecofog.gf:
 
